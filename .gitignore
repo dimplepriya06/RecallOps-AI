@@ -27,3 +27,7 @@ Thumbs.db
 
 # Local backup
 frontend/src/App.backup.tsx
+
+# All Node.js dependencies
+node_modules/
+**/node_modules/
